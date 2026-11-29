@@ -1,0 +1,799 @@
+{
+  "count": 29,
+  "note": "这些状态说明本轮统一协议的适用性或审核问题，不代表吞吐为零，也不等同于低效或死锁。",
+  "rows": [
+    {
+      "id": "J015",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J015",
+        "blueprint_sha256": "0c8bfa938334d5f3c3aa8a87325d55845294725d5d0589c2d35a7ae892f84a2a",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J017",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J017",
+        "blueprint_sha256": "e3741d4f29ee4e1c78f5b54ba49494eaba80e4a747441279051f5c41ee0291ab",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J034",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J034",
+        "blueprint_sha256": "439f997cd93d26dff26739763efd57363ca07e730a306312f447ef139d7023dd",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J036",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J036",
+        "blueprint_sha256": "0223e4cc81b1be5a540b2c062299c6a0ef8b1d37ad07730736f91a29764050b1",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J037",
+      "status": "native_import_or_audit_error",
+      "reason_zh": "原生导入或建造审查未通过",
+      "evidence": {
+        "id": "J037",
+        "blueprint_sha256": "a18ad41d8b9497a4e2dcf86edb6ca3f329c549caa31efa0844b8dadba94d3b05",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.109 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "__level__/control.lua:38: ghost count mismatch",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J039",
+      "status": "fixture_placement_error",
+      "reason_zh": "与统一测试场景的接轨或布置冲突",
+      "evidence": {
+        "id": "J039",
+        "blueprint_sha256": "2dad312a3ced10122277b47259e1c4a0c7e5b9fdc599c083aec54113f96b179f",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.108 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J042",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J042",
+        "blueprint_sha256": "de4b937a14d23daced64ac83b68f80c77e6c1f9f66a188bcc629c35479a35014",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J047",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J047",
+        "blueprint_sha256": "33f4021977f33236760befbb48e5855791e10175153d0c06629948a5d068c02b",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J053",
+      "status": "native_import_or_audit_error",
+      "reason_zh": "原生导入或建造审查未通过",
+      "evidence": {
+        "id": "J053",
+        "blueprint_sha256": "0e208566c8990e759aad259f50e24fb96d787a2cea6ca5c2eda92ab6982e0fed",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.235 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J054",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J054",
+        "blueprint_sha256": "07d74fc6aa1e70fdfb1b853574389e36d746271a7e3ded7d78ac2fa6a0c76cbf",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J063",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J063",
+        "blueprint_sha256": "0c317f93aacd7255a2638da5b5d81d762437c96deabd8bf63056e981a48de75a",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J065",
+      "status": "fixture_placement_error",
+      "reason_zh": "与统一测试场景的接轨或布置冲突",
+      "evidence": {
+        "id": "J065",
+        "blueprint_sha256": "3705b46c65d7b17825ecf01c5b15915291f6c796d37c1f0f4f123563bef5f82e",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.643 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J089",
+      "status": "native_import_or_audit_error",
+      "reason_zh": "原生导入或建造审查未通过",
+      "evidence": {
+        "id": "J089",
+        "blueprint_sha256": "b74b1deb5d887b7ccb32e2bf3f0874c6599bc89f4c3c581536c211f1827ddcb7",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.573 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "__level__/control.lua:41: core count mismatch",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J100",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J100",
+        "blueprint_sha256": "97a2392ebda3320a2acc9f4b12a1bf5eae0d8e9c67987daa4cb1aad414f7731f",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J103",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J103",
+        "blueprint_sha256": "fedc1ef8da7ed05bb0163bf2803d22b21d6715eaf2dd4303f8e28d36bac52822",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J110",
+      "status": "missing_arm_to_arm_route",
+      "reason_zh": "未满足四臂之间全部方向可达的统一要求",
+      "evidence": {
+        "id": "J110",
+        "blueprint_sha256": "05453a27c4a2f13796ecf04ed8b83c0e91e0109ebdb6e7526382f3858cc9006f",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": false,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J111",
+      "status": "missing_arm_to_arm_route",
+      "reason_zh": "未满足四臂之间全部方向可达的统一要求",
+      "evidence": {
+        "id": "J111",
+        "blueprint_sha256": "c7458691ee4e0564f38d7ffc6bb265c81a5dc7780e11ab987b2efbc2adf280a1",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": false,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J115",
+      "status": "missing_arm_to_arm_route",
+      "reason_zh": "未满足四臂之间全部方向可达的统一要求",
+      "evidence": {
+        "id": "J115",
+        "blueprint_sha256": "310ff955427e0595109d9ac0fc8729837fe6e8b87fa36f191e4da4dbd4511fe0",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": false,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J137",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J137",
+        "blueprint_sha256": "f0be72f439b045673c01a74a36154ff80c8ed2ab005373446787a92111177e83",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J149",
+      "status": "missing_arm_to_arm_route",
+      "reason_zh": "未满足四臂之间全部方向可达的统一要求",
+      "evidence": {
+        "id": "J149",
+        "blueprint_sha256": "9bb13368ff1e80bf26dc78611196bbe52361b6cdf372f72cdd3cfa3ff859e95b",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": false,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J153",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J153",
+        "blueprint_sha256": "c33990dcabdea7932c624fd5b5a7dada1d0c376b8eb870d0722f5758b8250d2b",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          6,
+          7,
+          2,
+          7
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J154",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J154",
+        "blueprint_sha256": "5453e099d7f6c4842c267bd4d23a483bb758aa435281b4eb205a66a092a842f2",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          8,
+          5,
+          2,
+          3
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J157",
+      "status": "native_import_or_audit_error",
+      "reason_zh": "原生导入或建造审查未通过",
+      "evidence": {
+        "id": "J157",
+        "blueprint_sha256": "54bc2541ebfdeabba85f229203f686236830f453d977a0a1ad8b9bbce8e64426",
+        "exit_code": 1,
+        "native_gate": false,
+        "process_status": "game_failed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_signals_working": null,
+        "error_excerpt": [
+          "   2.236 Error RunTest.cpp:67: Error loading scenario: The scenario level caused a non-recoverable error.",
+          "Please report this error to the scenario author.",
+          "Error while running event level::on_init()",
+          "__level__/control.lua:38: ghost count mismatch",
+          "\t[C]: in function 'assert'"
+        ]
+      }
+    },
+    {
+      "id": "J192",
+      "status": "missing_arm_to_arm_route",
+      "reason_zh": "未满足四臂之间全部方向可达的统一要求",
+      "evidence": {
+        "id": "J192",
+        "blueprint_sha256": "266ee02051a9e589ce412be18168f02be85259cfabceb535e48445699f4b7c94",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": false,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J230",
+      "status": "specialised_lane_dispatcher_required",
+      "reason_zh": "需要专用车道分配器，不符合本轮逐入口统一供给",
+      "evidence": {
+        "id": "J230",
+        "blueprint_sha256": "a372d5c7448f681df6c7d69f3db8416fa2a5610ba637ce26d24754f9bda7e106",
+        "exit_code": 0,
+        "native_gate": true,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J243",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J243",
+        "blueprint_sha256": "bbab5a757ed77def74c518ce1de1f248300a3aabb0187081ea0557e15e8e50b0",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J248",
+      "status": "source_signals_not_working",
+      "reason_zh": "原信号配置未通过本轮信号有效性检查",
+      "evidence": {
+        "id": "J248",
+        "blueprint_sha256": "4e4911255e333d31e6e63a4ee50a85c23160b2bd30a92cbe956ee08f6ee7a174",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": true,
+        "edge_count_ok": true,
+        "edge_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": false
+      }
+    },
+    {
+      "id": "J265",
+      "status": "exterior_port_adapter_required",
+      "reason_zh": "接口不适配本轮统一测试，需要额外端口适配",
+      "evidence": {
+        "id": "J265",
+        "blueprint_sha256": "3f15007449a4363622a98e93ab482410fbb808eed0491ddfe974d5dd7c2434c2",
+        "exit_code": 0,
+        "native_gate": false,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "edge_count_ok": false,
+        "edge_counts": [
+          8,
+          4,
+          8,
+          4
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    },
+    {
+      "id": "J289",
+      "status": "specialised_lane_dispatcher_required",
+      "reason_zh": "需要专用车道分配器，不符合本轮逐入口统一供给",
+      "evidence": {
+        "id": "J289",
+        "blueprint_sha256": "26ca9af34a614b5cb6fca6ce0d0afcb11694206796daf58bb5908331d470050a",
+        "exit_code": 0,
+        "native_gate": true,
+        "process_status": "passed",
+        "uniform_per_lane_benchmark_eligible": false,
+        "all_side_od": true,
+        "every_input_all_three_destinations": false,
+        "edge_count_ok": true,
+        "edge_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "engine": {
+          "base": "2.1.25",
+          "elevated-rails": "2.1.25",
+          "quality": "2.1.25",
+          "recycler": "2.1.25",
+          "space-age": "2.1.25"
+        },
+        "all_signals_working": true
+      }
+    }
+  ]
+}

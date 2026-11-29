@@ -1,0 +1,466 @@
+{
+  "blueprint_count": 30,
+  "book_sha256": "966f3b4101da9c3b224caf39dec10fa0cc7495a561540d3faa474ebadc3e7b0c",
+  "all_tested_inner_objects_preserved": true,
+  "all_original_strings_byte_identical": true,
+  "final_editorial_order_preserved": true,
+  "scoreboard_v4_sha256": "cbf7f868dd1c86255855053897768b38858d206731d23dbc93911f788b35840c",
+  "editorial_plan_v4_sha256": "a9fa2ebb2e6fe749092698d92b55b4884c1614de694874b6cd289ed80a21b47c",
+  "engine": "Factorio 2.1.25 build 88022 linux64 headless",
+  "native_import": {
+    "status": "passed",
+    "result": {
+      "all_built_without_entity_loss": true,
+      "blueprint_count": 30,
+      "rows": [
+        {
+          "id": "J214V4",
+          "entities": 44,
+          "entity_counts": {
+            "small-lamp": 4,
+            "legacy-curved-rail": 16,
+            "rail-chain-signal": 8,
+            "legacy-straight-rail": 12,
+            "rail-signal": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J087",
+          "entities": 165,
+          "entity_counts": {
+            "curved-rail-a": 16,
+            "rail-signal": 24,
+            "straight-rail": 88,
+            "curved-rail-b": 16,
+            "rail-chain-signal": 20,
+            "big-electric-pole": 1
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J113",
+          "entities": 121,
+          "entity_counts": {
+            "legacy-curved-rail": 28,
+            "legacy-straight-rail": 64,
+            "rail-signal": 16,
+            "rail-chain-signal": 12,
+            "big-electric-pole": 1
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J057",
+          "entities": 397,
+          "entity_counts": {
+            "curved-rail-a": 44,
+            "straight-rail": 144,
+            "rail-signal": 88,
+            "roboport": 5,
+            "half-diagonal-rail": 8,
+            "substation": 12,
+            "curved-rail-b": 40,
+            "rail-ramp": 12,
+            "elevated-straight-rail": 16,
+            "elevated-curved-rail-a": 12,
+            "elevated-curved-rail-b": 12,
+            "rail-support": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J294",
+          "entities": 242,
+          "entity_counts": {
+            "rail-signal": 6,
+            "straight-rail": 180,
+            "rail-chain-signal": 24,
+            "curved-rail-a": 16,
+            "curved-rail-b": 16
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J130",
+          "entities": 658,
+          "entity_counts": {
+            "legacy-straight-rail": 526,
+            "rail-signal": 38,
+            "legacy-curved-rail": 78,
+            "rail-chain-signal": 16
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J306",
+          "entities": 384,
+          "entity_counts": {
+            "rail-signal": 6,
+            "straight-rail": 192,
+            "rail-chain-signal": 64,
+            "curved-rail-a": 32,
+            "curved-rail-b": 24,
+            "rail-ramp": 4,
+            "half-diagonal-rail": 8,
+            "elevated-straight-rail": 48,
+            "rail-support": 6
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J031",
+          "entities": 477,
+          "entity_counts": {
+            "small-lamp": 30,
+            "big-electric-pole": 13,
+            "straight-rail": 214,
+            "rail-signal": 72,
+            "curved-rail-a": 36,
+            "half-diagonal-rail": 12,
+            "rail-ramp": 10,
+            "elevated-curved-rail-b": 12,
+            "elevated-curved-rail-a": 12,
+            "rail-support": 10,
+            "elevated-straight-rail": 36,
+            "elevated-half-diagonal-rail": 4,
+            "curved-rail-b": 16
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J302",
+          "entities": 318,
+          "entity_counts": {
+            "rail-signal": 4,
+            "straight-rail": 248,
+            "curved-rail-b": 16,
+            "curved-rail-a": 16,
+            "rail-chain-signal": 34
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J185",
+          "entities": 88,
+          "entity_counts": {
+            "legacy-curved-rail": 28,
+            "rail-signal": 12,
+            "legacy-straight-rail": 40,
+            "rail-chain-signal": 8
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J002",
+          "entities": 344,
+          "entity_counts": {
+            "curved-rail-a": 48,
+            "rail-signal": 12,
+            "straight-rail": 194,
+            "curved-rail-b": 48,
+            "rail-chain-signal": 20,
+            "big-electric-pole": 8,
+            "rail-ramp": 4,
+            "elevated-straight-rail": 10
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J048",
+          "entities": 266,
+          "entity_counts": {
+            "rail-ramp": 8,
+            "half-diagonal-rail": 16,
+            "rail-signal": 54,
+            "curved-rail-a": 22,
+            "straight-rail": 44,
+            "curved-rail-b": 20,
+            "elevated-curved-rail-b": 18,
+            "elevated-curved-rail-a": 24,
+            "elevated-straight-rail": 34,
+            "rail-support": 16,
+            "elevated-half-diagonal-rail": 10
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J009",
+          "entities": 364,
+          "entity_counts": {
+            "curved-rail-a": 24,
+            "rail-ramp": 16,
+            "curved-rail-b": 28,
+            "rail-signal": 100,
+            "half-diagonal-rail": 8,
+            "elevated-curved-rail-b": 20,
+            "elevated-curved-rail-a": 28,
+            "straight-rail": 40,
+            "elevated-straight-rail": 72,
+            "rail-support": 24,
+            "elevated-half-diagonal-rail": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J135",
+          "entities": 2620,
+          "entity_counts": {
+            "legacy-curved-rail": 216,
+            "rail-signal": 268,
+            "legacy-straight-rail": 2000,
+            "rail-chain-signal": 136
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J068",
+          "entities": 452,
+          "entity_counts": {
+            "curved-rail-a": 46,
+            "straight-rail": 158,
+            "rail-support": 20,
+            "elevated-curved-rail-b": 28,
+            "rail-signal": 102,
+            "elevated-curved-rail-a": 26,
+            "half-diagonal-rail": 14,
+            "elevated-half-diagonal-rail": 10,
+            "elevated-straight-rail": 24,
+            "rail-ramp": 8,
+            "curved-rail-b": 16
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J125",
+          "entities": 1453,
+          "entity_counts": {
+            "big-electric-pole": 17,
+            "rail-signal": 232,
+            "legacy-curved-rail": 200,
+            "legacy-straight-rail": 972,
+            "rail-chain-signal": 32
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J152",
+          "entities": 3956,
+          "entity_counts": {
+            "legacy-curved-rail": 412,
+            "legacy-straight-rail": 3100,
+            "rail-signal": 216,
+            "rail-chain-signal": 228
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J043",
+          "entities": 454,
+          "entity_counts": {
+            "curved-rail-a": 34,
+            "rail-signal": 96,
+            "straight-rail": 190,
+            "curved-rail-b": 24,
+            "half-diagonal-rail": 22,
+            "rail-ramp": 10,
+            "elevated-straight-rail": 52,
+            "rail-support": 12,
+            "elevated-curved-rail-a": 8,
+            "elevated-half-diagonal-rail": 2,
+            "elevated-curved-rail-b": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J032",
+          "entities": 270,
+          "entity_counts": {
+            "rail-ramp": 8,
+            "straight-rail": 114,
+            "elevated-curved-rail-a": 8,
+            "elevated-straight-rail": 82,
+            "rail-signal": 24,
+            "elevated-curved-rail-b": 8,
+            "curved-rail-b": 8,
+            "rail-support": 10,
+            "curved-rail-a": 8
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J148",
+          "entities": 3012,
+          "entity_counts": {
+            "legacy-curved-rail": 232,
+            "rail-signal": 152,
+            "legacy-straight-rail": 2496,
+            "rail-chain-signal": 132
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J292",
+          "entities": 532,
+          "entity_counts": {
+            "rail-signal": 80,
+            "straight-rail": 260,
+            "rail-ramp": 12,
+            "curved-rail-a": 32,
+            "curved-rail-b": 32,
+            "half-diagonal-rail": 20,
+            "elevated-curved-rail-a": 24,
+            "elevated-half-diagonal-rail": 12,
+            "rail-support": 16,
+            "elevated-curved-rail-b": 16,
+            "elevated-straight-rail": 28
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J259",
+          "entities": 128,
+          "entity_counts": {
+            "legacy-curved-rail": 32,
+            "rail-signal": 8,
+            "rail-chain-signal": 32,
+            "legacy-straight-rail": 56
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J256",
+          "entities": 340,
+          "entity_counts": {
+            "legacy-curved-rail": 48,
+            "rail-signal": 8,
+            "legacy-straight-rail": 212,
+            "rail-chain-signal": 68,
+            "big-electric-pole": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J272",
+          "entities": 592,
+          "entity_counts": {
+            "wooden-chest": 4,
+            "legacy-curved-rail": 32,
+            "legacy-straight-rail": 440,
+            "rail-signal": 28,
+            "rail-chain-signal": 88
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J235",
+          "entities": 700,
+          "entity_counts": {
+            "curved-rail-b": 32,
+            "straight-rail": 212,
+            "rail-ramp": 16,
+            "rail-signal": 110,
+            "curved-rail-a": 40,
+            "elevated-curved-rail-a": 32,
+            "rail-support": 30,
+            "rail-chain-signal": 32,
+            "elevated-straight-rail": 148,
+            "elevated-curved-rail-b": 40,
+            "elevated-half-diagonal-rail": 8
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J242",
+          "entities": 1604,
+          "entity_counts": {
+            "curved-rail-a": 128,
+            "curved-rail-b": 96,
+            "straight-rail": 652,
+            "elevated-curved-rail-b": 44,
+            "elevated-curved-rail-a": 60,
+            "rail-chain-signal": 24,
+            "half-diagonal-rail": 36,
+            "rail-support": 64,
+            "rail-signal": 80,
+            "rail-ramp": 40,
+            "elevated-straight-rail": 376,
+            "elevated-half-diagonal-rail": 4
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J240",
+          "entities": 1006,
+          "entity_counts": {
+            "curved-rail-b": 70,
+            "rail-signal": 164,
+            "curved-rail-a": 112,
+            "straight-rail": 436,
+            "half-diagonal-rail": 68,
+            "elevated-curved-rail-b": 12,
+            "elevated-curved-rail-a": 20,
+            "rail-support": 18,
+            "elevated-straight-rail": 82,
+            "rail-ramp": 24
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J233",
+          "entities": 940,
+          "entity_counts": {
+            "curved-rail-a": 96,
+            "rail-signal": 172,
+            "curved-rail-b": 88,
+            "straight-rail": 260,
+            "half-diagonal-rail": 8,
+            "elevated-half-diagonal-rail": 28,
+            "elevated-curved-rail-b": 20,
+            "elevated-straight-rail": 172,
+            "rail-support": 44,
+            "rail-ramp": 24,
+            "elevated-curved-rail-a": 28
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J241",
+          "entities": 1236,
+          "entity_counts": {
+            "curved-rail-b": 78,
+            "curved-rail-a": 92,
+            "rail-signal": 160,
+            "straight-rail": 486,
+            "rail-ramp": 18,
+            "half-diagonal-rail": 78,
+            "elevated-straight-rail": 220,
+            "elevated-curved-rail-b": 32,
+            "rail-support": 40,
+            "elevated-curved-rail-a": 32
+          },
+          "source_count_preserved": true
+        },
+        {
+          "id": "J237",
+          "entities": 2358,
+          "entity_counts": {
+            "curved-rail-a": 144,
+            "rail-signal": 380,
+            "straight-rail": 1168,
+            "half-diagonal-rail": 88,
+            "rail-ramp": 40,
+            "elevated-curved-rail-a": 64,
+            "rail-support": 74,
+            "elevated-curved-rail-b": 40,
+            "elevated-half-diagonal-rail": 62,
+            "curved-rail-b": 72,
+            "elevated-straight-rail": 226
+          },
+          "source_count_preserved": true
+        }
+      ]
+    }
+  },
+  "scope": "Each page imports and builds natively without rail/signal/entity loss. Benchmark results remain bound to separate formal six-case observations."
+}

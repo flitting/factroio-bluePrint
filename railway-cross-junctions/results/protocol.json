@@ -1,0 +1,110 @@
+{
+  "screening_protocol": {
+    "seeds": [
+      1129
+    ],
+    "warmup_seconds": 20,
+    "measurement_seconds": 60,
+    "supply_caption": "持续饱和 FIFO 供给；每入口先放 16 列、远端持续补车，逐例验证入口不断供。必要时按协议用 40 列复验。",
+    "game_version": "Factorio 2.1.25",
+    "train": "1 台机车 + 4 节空载货运车厢；普通品质",
+    "fuel": "核燃料",
+    "braking_technology": 7,
+    "scenarios": {
+      "均衡车流": {
+        "左转": 0.3333333333333333,
+        "直行": 0.3333333333333333,
+        "右转": 0.3333333333333333
+      },
+      "直行为主": {
+        "左转": 0.15,
+        "直行": 0.7,
+        "右转": 0.15
+      }
+    },
+    "native_supply_protocol": {
+      "boundary_speed": "Initial preloaded trains start at rest. Each later train is created only at the far source boundary after the preceding source locomotive is at least 40 tiles ahead; it inherits at most that predecessor speed once at creation, then all driving is native. No in-junction speed writes.",
+      "entry_plane_tiles": 80,
+      "exit_clearance_tiles": 40,
+      "exit_plane_tiles": 80,
+      "fallback": "If 16-train supply fails, repeat the affected case with40 initial trains and flag that configuration; never rank an exhausted-supply observation.",
+      "initial_trains_per_input": 16,
+      "inlet_outlet_signal_spacing_tiles": 8,
+      "mode": "continuously replenished saturated FIFO per input track",
+      "output_rail_length_tiles": 800,
+      "output_station_offset_tiles": 700,
+      "retirement_plane_tiles": 400,
+      "source_rng": "Park-Miller; independent logical input i starts at (seed + i*104729) mod 2147483647",
+      "source_saturation_gate": "No tick without an upstream train during the counting window, and nearest upstream locomotive is within160 tiles at every 1-second sample. Every case verifies request sequence, FIFO, zero damage, and request/consist conservation.",
+      "train_spacing_tiles": 40
+    },
+    "throughput_unit": "列/分钟"
+  },
+  "precision_protocol": {
+    "seeds": [
+      1201,
+      1213,
+      1223
+    ],
+    "warmup_seconds": 60,
+    "measurement_seconds": 180,
+    "supply_caption": "持续饱和 FIFO 供给；每入口先放 16 列、远端持续补车，逐例验证入口不断供。必要时按协议用 40 列复验。",
+    "game_version": "Factorio 2.1.25",
+    "train": "1 台机车 + 4 节空载货运车厢；普通品质",
+    "fuel": "核燃料",
+    "braking_technology": 7,
+    "scenarios": {
+      "均衡车流": {
+        "左转": 0.3333333333333333,
+        "直行": 0.3333333333333333,
+        "右转": 0.3333333333333333
+      },
+      "直行为主": {
+        "左转": 0.15,
+        "直行": 0.7,
+        "右转": 0.15
+      }
+    },
+    "native_supply_protocol": {
+      "boundary_speed": "Initial preloaded trains start at rest. Each later train is created only at the far source boundary after the preceding source locomotive is at least 40 tiles ahead; it inherits at most that predecessor speed once at creation, then all driving is native. No in-junction speed writes.",
+      "entry_plane_tiles": 80,
+      "exit_clearance_tiles": 40,
+      "exit_plane_tiles": 80,
+      "fallback": "If 16-train supply fails, repeat the affected case with40 initial trains and flag that configuration; never rank an exhausted-supply observation.",
+      "initial_trains_per_input": 16,
+      "inlet_outlet_signal_spacing_tiles": 8,
+      "mode": "continuously replenished saturated FIFO per input track",
+      "output_rail_length_tiles": 800,
+      "output_station_offset_tiles": 700,
+      "retirement_plane_tiles": 400,
+      "source_rng": "Park-Miller; independent logical input i starts at (seed + i*104729) mod 2147483647",
+      "source_saturation_gate": "No tick without an upstream train during the counting window, and nearest upstream locomotive is within160 tiles at every 1-second sample. Every case verifies request sequence, FIFO, zero damage, and request/consist conservation.",
+      "train_spacing_tiles": 40
+    },
+    "throughput_unit": "列/分钟"
+  },
+  "recovery_protocol": {
+    "close_seconds": 20,
+    "deadline_seconds": 360,
+    "finite_bank_per_input": 24,
+    "reopen_seconds": 80,
+    "scope": "one finite blocked-exit test; not a proof for arbitrary networks",
+    "seed": 1223
+  },
+  "selection_rule": "每个细结构类别 × 车道数组内，按初筛 E 取前两名，再加入两工况平均通行量最高者；重复合并，每组最多三项。详细复测使用三个新种子。视频主要代表由复测结果和叙事编辑另行确定。",
+  "selection_fixed_before_precision": true,
+  "protocol_sha256": "52dbec3d59f58822d531e9dfd7cdf6c891c576354a81b6d75528ff1f7bc197a5",
+  "formula": {
+    "name": "空间通行效率",
+    "expression": "((balanced_throughput + straight_dominant_throughput) / 2) / sqrt(area_full)",
+    "area_definition": "Native AABB of all original blueprint entities; original lead-ins included, test-only lead-ins/adapters excluded.",
+    "unit": "列/(分钟·格)",
+    "lane_normalization": false
+  },
+  "measured_count": 48,
+  "original_class_selected_count": 46,
+  "supplemental_representatives": [
+    "J002",
+    "J214V4"
+  ]
+}

@@ -2,6 +2,16 @@
 A savePath for game factroio blueprint
 ## 我用来存放游戏异星工厂蓝图的地方
 
+## 十字铁路枢纽盘点：视频配套蓝图
+
+视频《异星工厂十字铁路枢纽盘点》，Veros25。
+
+- **[30 张主讲蓝图与全部初筛候选](railway-cross-junctions/README.md)**
+- [主讲蓝图簿：复制字符串导入](railway-cross-junctions/featured_blueprint_book.txt)
+- [直接打开主讲蓝图簿纯文本](https://raw.githubusercontent.com/flitting/factroio-bluePrint/main/railway-cross-junctions/featured_blueprint_book.txt)
+
+包含 21 张双轨和 9 张四车道主讲蓝图，以及 263 个初筛候选的原始蓝图、可用受测版本、48 项精测结果与逐图来源。社区作品保留原作者与来源标注；各版本及测试条件以该目录说明为准。
+
 ## 太阳能蓝图：从50×50到祝融星
 
 视频《异星工厂｜太阳能蓝图怎么摆？从50×50到祝融星》配套蓝图，Veros25。
@@ -35,3 +45,4 @@ A savePath for game factroio blueprint
 ## 铁路优化实验（2026-11-25）
 
 最终清理版蓝图、吞吐/面积/CPU 对照与原生测试说明见 [铁路优化](railway/README.md)。
+
